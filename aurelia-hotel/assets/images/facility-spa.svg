@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="spaWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8DFD3"/>
+      <stop offset="100%" stop-color="#C9BCA9"/>
+    </linearGradient>
+    <linearGradient id="spaWater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#53B8B2"/>
+      <stop offset="100%" stop-color="#28767A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#spaWall)"/>
+  <!-- Travertine Arches -->
+  <path d="M120 495 V215 A140 140 0 0 1 400 215 V495 Z" fill="#F8E9C8" opacity="0.72"/>
+  <path d="M460 495 V215 A140 140 0 0 1 740 215 V495 Z" fill="#F8E9C8" opacity="0.72"/>
+  <path d="M800 495 V215 A140 140 0 0 1 1080 215 V495 Z" fill="#F8E9C8" opacity="0.72"/>
+  <!-- Heated Indoor Pool -->
+  <polygon points="150,510 1050,510 1130,695 70,695" fill="url(#spaWater)" stroke="#F5EFE6" stroke-width="10"/>
+  <g stroke="#B8F2EE" stroke-width="2.5" opacity="0.5">
+    <line x1="250" y1="560" x2="550" y2="560"/>
+    <line x1="650" y1="595" x2="960" y2="595"/>
+    <line x1="310" y1="640" x2="770" y2="640"/>
+  </g>
+  <!-- Spa Loungers -->
+  <rect x="85" y="455" width="120" height="32" rx="8" fill="#FAF7F2" stroke="#8C735B" stroke-width="2"/>
+  <rect x="995" y="455" width="120" height="32" rx="8" fill="#FAF7F2" stroke="#8C735B" stroke-width="2"/>
+</svg>
